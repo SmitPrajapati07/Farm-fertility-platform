@@ -1,0 +1,12 @@
+# External dataset
+dataset/
+
+# Python & Jupyter caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Runtime user uploads & sample request images
+app/static/uploaded_images/
+app/farmer_request/
+app/UPLOAD_FOLDER/
